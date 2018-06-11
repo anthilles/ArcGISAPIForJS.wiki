@@ -27,6 +27,9 @@ Generalnie rozszerzenie do vcode
 link: - link :)
 * Snippets - kolejny wspomagacz, robi gotowce kodu + jest strona snippet generator.
 
-* JSAPI Resources
+# JSAPI Resources
 Resources pomocne dla dev JSAPI
 info o pracy z frameworkami (React)
+
+# Dodatkowe rozszerzenia
+* Awersome autocomplite for GitHub
