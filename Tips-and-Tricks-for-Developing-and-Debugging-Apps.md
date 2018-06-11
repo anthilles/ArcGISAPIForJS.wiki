@@ -33,3 +33,7 @@ info o pracy z frameworkami (React)
 
 # Dodatkowe rozszerzenia
 * Awersome autocomplite for GitHub
+* WhatFont
+* JsonView
+
+# Debugging : Breakpoints
